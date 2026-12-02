@@ -51,13 +51,13 @@
 <strong>GitHub stats</strong>
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=xMags&hide=prs,issues&count_private=true&show_icons=true&theme=transparent&disable_animations=true" height="150" alt="Magneto's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xMags&layout=compact&langs_count=6&card_width=366&theme=transparent&disable_animations=true" height="150" alt="Most used languages" />
+  <img src="./profile/stats.svg" height="150" alt="Magneto's GitHub stats" />
+  <img src="./profile/top-langs.svg" height="150" alt="Most used languages" />
 </p>
 
 <strong>Top public repositories</strong>
 
-[![Last Music Player](https://github-readme-stats.vercel.app/api/pin/?username=xMags&repo=Last-Music-Player&theme=transparent&description_lines_count=3)](https://github.com/xMags/Last-Music-Player)
-[![Halo](https://github-readme-stats.vercel.app/api/pin/?username=xMags&repo=Halo&theme=transparent&description_lines_count=3)](https://github.com/xMags/Halo)
-[![Halo Desktop](https://github-readme-stats.vercel.app/api/pin/?username=xMags&repo=Halo-Desktop&theme=transparent&description_lines_count=3)](https://github.com/xMags/Halo-Desktop)
-[![Last Download Manager](https://github-readme-stats.vercel.app/api/pin/?username=xMags&repo=Last-Download-Manager&theme=transparent&description_lines_count=3)](https://github.com/xMags/Last-Download-Manager)
+[![Last Music Player](./profile/pin-last-music-player.svg)](https://github.com/xMags/Last-Music-Player)
+[![Halo](./profile/pin-halo.svg)](https://github.com/xMags/Halo)
+[![Halo Desktop](./profile/pin-halo-desktop.svg)](https://github.com/xMags/Halo-Desktop)
+[![Last Download Manager](./profile/pin-last-download-manager.svg)](https://github.com/xMags/Last-Download-Manager)
