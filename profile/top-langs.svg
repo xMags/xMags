@@ -138,7 +138,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="193.3"
+          width="193.31"
           height="8"
           fill="#f34b7d"
         />
@@ -146,9 +146,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="193.3"
+          x="193.31"
           y="0"
-          width="50.93"
+          width="50.92"
           height="8"
           fill="#A97BFF"
         />
@@ -158,7 +158,7 @@
           data-testid="lang-progress"
           x="244.23000000000002"
           y="0"
-          width="39.25"
+          width="39.24"
           height="8"
           fill="#3178c6"
         />
@@ -166,7 +166,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="283.48"
+          x="283.47"
           y="0"
           width="12.71"
           height="8"
@@ -176,7 +176,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="296.19"
+          x="296.18"
           y="0"
           width="11.52"
           height="8"
@@ -186,7 +186,7 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="307.71"
+          x="307.7"
           y="0"
           width="18.3"
           height="8"
@@ -206,7 +206,7 @@
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#A97BFF" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Kotlin 16.12%
+        Kotlin 16.11%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
@@ -227,7 +227,7 @@
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#44a51c" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        QML 3.64%
+        QML 3.65%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
