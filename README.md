@@ -41,6 +41,7 @@
     <br/>
     <a href="https://lastprojects.com"><img src="https://img.shields.io/badge/Projects-lastprojects.com-127a45?style=for-the-badge&labelColor=24292f&logo=googlechrome&logoColor=white" alt="Projects: lastprojects.com" /></a>
     <a href="https://magneto.zone"><img src="https://img.shields.io/badge/About-magneto.zone-1f6feb?style=for-the-badge&labelColor=24292f&logo=googlechrome&logoColor=white" alt="About: magneto.zone" /></a>
+    <a href="https://buymeacoffee.com/magneto"><img src="https://img.shields.io/badge/Support-Buy%20me%20a%20coffee-ffdd00?style=for-the-badge&labelColor=24292f&logo=buymeacoffee&logoColor=white" alt="Support: Buy me a coffee" /></a>
     <a href="mailto:info@magneto.zone"><img src="https://img.shields.io/badge/Email-info%40magneto.zone-c5372c?style=for-the-badge&labelColor=24292f&logo=gmail&logoColor=white" alt="Email: info@magneto.zone" /></a>
     </td>
   </tr>
