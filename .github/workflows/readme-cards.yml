@@ -62,12 +62,12 @@ jobs:
           token: ${{ env.CARD_TOKEN }}
           fail_on_error: true
 
-      - name: Halo Desktop card
+      - name: Halo Ember card
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: pin
-          options: username=xMags&repo=Halo-Desktop&description_lines_count=3&${{ env.CARD_STYLE }}
-          path: profile/pin-halo-desktop.svg
+          options: username=xMags&repo=Halo-Ember&description_lines_count=3&${{ env.CARD_STYLE }}
+          path: profile/pin-halo-ember.svg
           token: ${{ env.CARD_TOKEN }}
           fail_on_error: true
 

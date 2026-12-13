@@ -60,5 +60,5 @@
 
 [![Last Music Player](./profile/pin-last-music-player.svg)](https://github.com/xMags/Last-Music-Player)
 [![Halo](./profile/pin-halo.svg)](https://github.com/xMags/Halo)
-[![Halo Desktop](./profile/pin-halo-desktop.svg)](https://github.com/xMags/Halo-Desktop)
+[![Halo Ember](./profile/pin-halo-ember.svg)](https://github.com/xMags/Halo-Ember)
 [![Last Download Manager](./profile/pin-last-download-manager.svg)](https://github.com/xMags/Last-Download-Manager)
