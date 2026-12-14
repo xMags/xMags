@@ -122,7 +122,7 @@
     
 
     <text class="description" x="25" y="-5"> 
-      <tspan dy="1.2em" x="25">The experimental Windows app for Halo: native C++ and</tspan><tspan dy="1.2em" x="25">WinUI 3, Stremio-compatible addons and offline</tspan><tspan dy="1.2em" x="25">playback.</tspan>
+      <tspan dy="1.2em" x="25">The experimental Windows app for Halo: native C++ and</tspan><tspan dy="1.2em" x="25">WinUI 3, Stremio-compatible addons and offline playback.</tspan>
     </text>
 
     <g transform="translate(30, 75)">
