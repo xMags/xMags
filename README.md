@@ -55,10 +55,3 @@
   <img src="./profile/stats.svg" height="150" alt="Magneto's GitHub stats" />
   <img src="./profile/top-langs.svg" height="150" alt="Most used languages" />
 </p>
-
-<strong>Top public repositories</strong>
-
-[![Last Music Player](./profile/pin-last-music-player.svg)](https://github.com/xMags/Last-Music-Player)
-[![Halo](./profile/pin-halo.svg)](https://github.com/xMags/Halo)
-[![Halo Ember](./profile/pin-halo-ember.svg)](https://github.com/xMags/Halo-Ember)
-[![Last Download Manager](./profile/pin-last-download-manager.svg)](https://github.com/xMags/Last-Download-Manager)
