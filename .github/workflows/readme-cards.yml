@@ -35,6 +35,11 @@ jobs:
           token: ${{ env.CARD_TOKEN }}
           fail_on_error: true
 
+      - name: Show the profile's contribution count on the stats card
+        run: node .github/scripts/show-contributions.mjs profile/stats.svg xMags
+        env:
+          GITHUB_TOKEN: ${{ env.CARD_TOKEN }}
+
       - name: Top languages card
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
